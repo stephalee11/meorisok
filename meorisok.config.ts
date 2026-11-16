@@ -30,8 +30,8 @@ export const sources = [
     label: "Personal",
     dataSourceId: "41a05125-09c4-80ff-8808-000bb2b5018b",
     color: "butter",
-    // No due date or assignee column: every ticket counts as mine.
-    props: { title: "Name", status: "Status" },
+    // No assignee column: every ticket counts as mine.
+    props: { title: "Name", status: "Status", due: "Due Date" },
   },
 ] as const;
 
