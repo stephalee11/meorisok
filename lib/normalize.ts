@@ -7,7 +7,7 @@ import type { Priority, StatusKey, Task } from "./types";
 export type SourceProps = {
   title: string;
   status: string;
-  due: string;
+  due?: string;
   assignee?: string;
   priority?: string;
   phase?: string;
@@ -102,7 +102,7 @@ export function normalizePage(
     title: text(props[source.props.title])?.trim() || "(untitled)",
     status: toStatusKey(statusName, (m) => warn(`${source.id}: ${m}`)),
     notionStatusName: statusName,
-    due: dateStart(props[source.props.due]),
+    due: source.props.due ? dateStart(props[source.props.due]) : null,
     priority: source.props.priority ? priority(props[source.props.priority]) : undefined,
     phase: phase || undefined,
     url: page.url,

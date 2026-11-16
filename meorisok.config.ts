@@ -25,6 +25,14 @@ export const sources = [
       phase: "Phase",
     },
   },
+  {
+    id: "personal",
+    label: "Personal",
+    dataSourceId: "41a05125-09c4-80ff-8808-000bb2b5018b",
+    color: "butter",
+    // No due date or assignee column: every ticket counts as mine.
+    props: { title: "Name", status: "Status" },
+  },
 ] as const;
 
 export type Source = (typeof sources)[number];
