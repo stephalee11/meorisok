@@ -36,6 +36,7 @@ export type NotionPageLike = {
 const STATUS_BY_NAME: Record<string, StatusKey> = {
   backlog: "backlog",
   "this week": "this_week",
+  today: "this_week", // Personal board's name for it
   doing: "doing",
   done: "done",
 };
